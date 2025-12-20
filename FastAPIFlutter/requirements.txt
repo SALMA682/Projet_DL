@@ -1,0 +1,32 @@
+
+# ============================================
+# EMSI AI Platform - FastAPI Requirements
+# ============================================
+
+# Core FastAPI
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+pydantic==2.5.0
+
+# HTTP Requests
+requests==2.31.0
+
+# PDF Processing
+PyPDF2==3.0.1
+
+# Image Processing
+pillow==10.1.0
+
+# Machine Learning
+tensorflow==2.15.0
+keras==2.15.0
+numpy==1.24.3
+
+# Async support
+aiofiles==23.2.1
+
+# Optional: Production enhancements
+# redis==5.0.1  # For caching
+# python-jose[cryptography]==3.3.0  # For JWT
+# passlib[bcrypt]==1.7.4  # For password hashing
